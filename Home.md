@@ -1,14 +1,16 @@
 Welcome to the github_essentials wiki!
 
 This line is added for the first edit.
-[[here|Installation#alternative-methods]]
+
+# Getting started
+
+Here is how to get started. For alternative methods, go [[here|Installation#alternative-methods]]
 
 # Installation
 
-# alternative-methods
+# Alternative methods
 
-# Contributing
+# Contribute
 
-***
 Please look at [[Contributing]] for more information.
 
