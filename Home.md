@@ -6,3 +6,5 @@ This line is added for the first edit.
 
 ***
 Please look at [[Contributing]] for more information.
+
+[[here|Installation#alternative-methods]]
